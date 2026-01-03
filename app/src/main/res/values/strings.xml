@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">PIMS</string>
+    <string-array name="punch_options">
+        <item>上班</item>
+        <item>下班</item>
+    </string-array>
+</resources>
